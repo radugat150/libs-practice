@@ -25,12 +25,6 @@ bad_countries=df[mask]
 print (bad_countries["lack_of_care_mln", "country"])
 
 
-# plt.plot(df['country'], df['depression_pct'], color='red', label='depression')
-# plt.plot(df['social_medial'], df['anxiety_pct'], color='blue', label='anxiety')
-plt.scatter(df['social_media_hours_daily'], df['youth_mh_crisis_score'], color = 'red', s=100, marker='o', label='Social Media Hours', alpha=0.4)
-
-plt.show()
-
 plt.plot(df["country"], df["depression_pct"], color="red", label="depression")
 plt.plot(df["social_medial"], df["anxiety_pct"], color="blue", label="anxiety")
 plt.scatter(df["social_media_hours_daily"], df["youth_mh_crisis_score"], color="red", s=100, marker="o", label="Social Media Hours", alpha=0.4)
