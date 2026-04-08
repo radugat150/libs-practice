@@ -18,7 +18,7 @@ print (df.nlargest(5, ["suicides total"]))
 Ukraine = df[df["country"=="Ukraine"]]
 print (Ukraine["suicides total"])
 
-
+plt.figure(figsize=(16, 9))
 mask=(df["mh_system_score"]<=5) and (df["gdp_per_capita_usd"]>=40000)
 df["lack_of_care_mln"]=df["population_millions"]*df["treatment_gap_pct"]*100
 bad_countries=df[mask]
