@@ -9,7 +9,9 @@ likes = np.array([1200, 3000, 800, 4100])
 comments = np.array([150, 400, 50, 600])
 
 # TODO:
-
+total_interactions=likes+comments
+engagement=total_interactions/views*100
+print (engagement)
 
 
 # Guided Practice 1
