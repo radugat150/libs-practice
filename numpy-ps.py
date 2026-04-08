@@ -31,6 +31,11 @@ cpu_load = np.array([
 ])
 
 # TODO:
+avg_load=np.mean(cpu_load, axis=1)
+print(avg_load)
+server_max=np.max(cpu_load, axis=1)
+print (server_max)
+
 
 
 
