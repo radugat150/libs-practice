@@ -12,3 +12,10 @@ depression.sort("depression_pct")
 print(depression["country", "depression_pct"])
 
 
+df["suicides total"]=df["suicide_rate_per100k"]*df["population_millions"]*10
+print (df["country", "suicides total"])
+print (df.nlargest(5, ["suicides total"]))
+Ukraine = df[df["country"=="Ukraine"]]
+print (Ukraine["suicides total"])
+
+
