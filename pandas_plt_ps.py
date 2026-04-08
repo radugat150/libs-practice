@@ -19,3 +19,7 @@ Ukraine = df[df["country"=="Ukraine"]]
 print (Ukraine["suicides total"])
 
 
+mask=(df["mh_system_score"]<=5) and (df["gdp_per_capita_usd"]>=40000)
+df["lack_of_care_mln"]=df["population_millions"]*df["treatment_gap_pct"]*100
+bad_countries=df[mask]
+print (bad_countries["lack_of_care_mln", "country"])
