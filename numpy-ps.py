@@ -19,7 +19,8 @@ rpm = np.array([1.5, 2.0, 0.8, 2.5])
 production_cost = np.array([10, 30, 5, 50])
 
 # TODO:
-
+money=views//1000*rpm-production_cost
+print(np.max(money))
 
 
 # Live Coding 2
