@@ -50,7 +50,11 @@ pings = np.array([
 ])
 
 # TODO:
-
+min_ping=np.min(pings, axis=1)
+big_ping=pings[pings>200]
+avg_ping=np.mean(pings)
+delay_time=big_ping.size/pings.size*100
+print(delay_time)
 
 
 
