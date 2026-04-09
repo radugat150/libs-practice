@@ -13,7 +13,6 @@ total_interactions=likes+comments
 engagement=total_interactions/views*100
 print (engagement)
 
-
 # Guided Practice 1
 rpm = np.array([1.5, 2.0, 0.8, 2.5])
 production_cost = np.array([10, 30, 5, 50])
@@ -21,7 +20,6 @@ production_cost = np.array([10, 30, 5, 50])
 # TODO:
 money=views//1000*rpm-production_cost
 print(np.max(money))
-
 
 # Live Coding 2
 cpu_load = np.array([
@@ -35,11 +33,6 @@ avg_load=np.mean(cpu_load, axis=1)
 print(avg_load)
 server_max=np.max(cpu_load, axis=1)
 print (server_max)
-
-
-
-
-
 
 # Guided Practice 2
 pings = np.array([
@@ -55,9 +48,6 @@ big_ping=pings[pings>200]
 avg_ping=np.mean(pings)
 delay_time=big_ping.size/pings.size*100
 print(delay_time)
-
-
-
 
 # Live Coding 3
 kagglehub.dataset_download("alitaqishah/global-mental-health-crisis-index-2026",
